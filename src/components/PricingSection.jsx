@@ -80,7 +80,7 @@ export default function PricingSection() {
             🔥 INSCRIÇÕES ABERTAS — VAGAS LIMITADAS 🔥
           </div>
 
-          <div style={{ padding: '3rem', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '3rem', alignItems: 'center' }}>
+          <div className="pricing-card-body" style={{ padding: '3rem', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '3rem', alignItems: 'center' }} data-class="pricing-inner">
             {/* Left: includes */}
             <div>
               <h3 style={{

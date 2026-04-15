@@ -32,16 +32,15 @@ export default function App() {
         bottom: 0, left: 0, right: 0,
         background: 'linear-gradient(90deg, #1A0A00, #0D0500)',
         borderTop: '1px solid rgba(212,169,66,0.3)',
-        padding: '0.75rem 2rem',
+        padding: '0.75rem 1.5rem',
         display: 'flex',
         justifyContent: 'space-between',
         alignItems: 'center',
         zIndex: 1000,
         backdropFilter: 'blur(10px)',
         gap: '1rem',
-        flexWrap: 'wrap',
       }}>
-        <div>
+        <div className="sticky-bar-text">
           <div style={{
             fontFamily: "'Bebas Neue', sans-serif",
             fontSize: '0.9rem', letterSpacing: '0.2em',
@@ -53,7 +52,7 @@ export default function App() {
             Depósito reembolsável · Vagas limitadas
           </div>
         </div>
-        <a href="#inscricao" className="btn-primary" style={{ fontSize: '0.9rem', padding: '0.6rem 1.8rem' }}>
+        <a href="#inscricao" className="btn-primary" style={{ fontSize: '0.9rem', padding: '0.6rem 1.8rem', marginLeft: 'auto' }}>
           GARANTIR VAGA — US$397
         </a>
       </div>
